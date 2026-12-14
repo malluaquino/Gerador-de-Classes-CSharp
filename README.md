@@ -23,8 +23,4 @@ Sistemas de Informação, com o objetivo de
 praticar lógica de programação, C# e conceitos
 de Programação Orientada a Objetos.
 
-## Demonstração
-
-Confira o vídeo de demonstração do projeto:
-
-[▶ Assistir ao vídeo GerarClasse](docs/GerarClasseTeste.mp4)
+[▶ Assistir ao vídeo GerarClasse](https://raw.githubusercontent.com/malluaquino/Gerador-de-Classes-CSharp/master/docs/GerarClasseTeste.mp4)
