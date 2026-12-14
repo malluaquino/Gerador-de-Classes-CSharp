@@ -24,4 +24,4 @@ praticar lógica de programação, C# e conceitos
 de Programação Orientada a Objetos.
 ## Demonstração
 
-[▶ Assistir ao vídeo do Gerador de Classes]([(https://youtu.be/HNP8476M590))
+[▶ Assistir ao vídeo do Gerador de Classes](https://youtu.be/HNP8476M590)
