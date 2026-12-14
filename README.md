@@ -22,3 +22,7 @@ Exercício desenvolvido durante a graduação em
 Sistemas de Informação, com o objetivo de
 praticar lógica de programação, C# e conceitos
 de Programação Orientada a Objetos.
+
+## Demonstração
+
+[Assistir ao vídeo de demonstração](docs/GerarClasseTeste.mp4)
