@@ -22,5 +22,6 @@ Exercício desenvolvido durante a graduação em
 Sistemas de Informação, com o objetivo de
 praticar lógica de programação, C# e conceitos
 de Programação Orientada a Objetos.
+## Demonstração
 
-[▶ Assistir ao vídeo GerarClasse](https://raw.githubusercontent.com/malluaquino/Gerador-de-Classes-CSharp/master/docs/GerarClasseTeste.mp4)
+[▶ Assistir ao vídeo do Gerador de Classes]([(https://youtu.be/HNP8476M590))
