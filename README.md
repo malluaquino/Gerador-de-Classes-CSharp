@@ -25,4 +25,6 @@ de Programação Orientada a Objetos.
 
 ## Demonstração
 
-[Assistir ao vídeo de demonstração](docs/GerarClasseTeste.mp4)
+Confira o vídeo de demonstração do projeto:
+
+[▶ Assistir ao vídeo GerarClasse](docs/GerarClasseTeste.mp4)
